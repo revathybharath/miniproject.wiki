@@ -44,3 +44,17 @@ Click finish
 File should show up on left-hand menu in Netbeans
 Make changes as you wish
 Repeat the 'to commit a change' instructions from section above
+
+# To add new files to Git repository:
+
+Add a folder/file to project in NetBeans (eg, add a new CSS file, login.php, etc)
+
+Right click on the folder/file, select Git->Add
+
+(type any code in the file you wish)
+
+Go to Team->Commit
+
+Go to Team->Push
+
+New folder/file should then show up the repository...
