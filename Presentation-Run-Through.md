@@ -9,12 +9,12 @@ Sky employee: Let me tell you about this amazing blog, etc…
 Admin: Let me show you what is going on behind the scenes...
 * Login/logout (Revathy)
 * Authorisation/security (Connie)
+* Admin page: manage categories, articles, users (Revathy)
 
 New employee: Wow, best blog ever. What if I want to sign up and post a new blog?
 * Add a new user (Revathy)
 * Submit a new post (Katrina)
 * View the new post - single article view (Katrina)
-* Admin page: manage categories, articles, users (Revathy)
 
 New new employee: New employee shows her the blog achive
 * Archive (Connie)
