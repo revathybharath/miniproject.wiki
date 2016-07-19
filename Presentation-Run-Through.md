@@ -5,6 +5,7 @@ New employee: Wanders in, first day on the job, sitting at lunch looking boredâ€
 Sky employee: Let me tell you about this amazing blog, etcâ€¦
 * Home page overview & blog theme (Tisha)
 * About us (Tisha)
+
 Admin: 
 * Login/logout (Revathy)
 * Authorisation/security (Connie)
