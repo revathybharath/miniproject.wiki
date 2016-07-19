@@ -20,7 +20,7 @@ New new employee: New employee shows her the blog achive
 * Archive (Connie)
 * Subscribe to new posts (Tisha) – might delete/add as something coming soon
 
-PowerPoint Slides – how we made it (10 mins)
+# PowerPoint Slides – how we made it (10 mins)
 * Introduction/Who We Are (everyone)
 * Software: Project Management (Katrina) & Toad/Wireframe (Revathy)
 * Teamwork (Tisha)
