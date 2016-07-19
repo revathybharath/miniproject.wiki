@@ -6,7 +6,7 @@ Sky employee: Let me tell you about this amazing blog, etc…
 * Home page overview & blog theme (Tisha)
 * About us (Tisha)
 
-Admin: 
+Admin: Let me show you what is going on behind the scenes...
 * Login/logout (Revathy)
 * Authorisation/security (Connie)
 
